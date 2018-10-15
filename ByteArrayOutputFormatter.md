@@ -29,7 +29,6 @@ public void ConfigureServices(IServiceCollection services) {
 ## HttpClient use
 Once configured in Startup.cs (see above), the call to ReadAsByteArrayAsync() will properly retrieve the response body as a byte array.  Example:
 ```C#
-            var response = await _client.SendAsync(request);
-            byte[] encrypted = await response.Content.ReadAsByteArrayAsync();
-}
+    var response = await _client.SendAsync(request);
+    byte[] encrypted = await response.Content.ReadAsByteArrayAsync();
 ```
