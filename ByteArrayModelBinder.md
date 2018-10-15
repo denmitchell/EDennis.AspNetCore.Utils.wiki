@@ -17,7 +17,8 @@ using EDennis.AspNetCore.Utils.ByteArray;
 Example:
 ```C#
         [HttpPost]
-        public byte[] Post([ModelBinder(BinderType = typeof(ByteArrayModelBinder))] byte[] bytes) {
+        public byte[] Post([ModelBinder(BinderType 
+                             = typeof(ByteArrayModelBinder))] byte[] bytes) {
             return bytes;
         }
 ```
