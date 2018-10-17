@@ -25,7 +25,7 @@ The SftpUploadMiddleware class is configured with options provided in the Config
         options.PasswordHeader = "X-SftpPassword";
     });
 ```
-Often, you will want to also hard-code not just the header keys, but the header values (connection parameter values) for the SftpMiddleware.  To do this, use the ResponseHeaderMiddleware and place its configuration **after** the configuration for the SftpMiddleware.  (It goes after because the HTTP response is evaluated in the pipeline's reverse order).  Note that the ResponseHeaderMiddleware option values configured in the Startup class can be overridden by header values passed during a particular request.  Here is a complete example, repeating the above code for clarity:
+Often, you will want to hard-code not just the header keys, but the header values (connection parameter values) for the SftpMiddleware.  To do this, use the ResponseHeaderMiddleware and place its configuration **after** the configuration for the SftpMiddleware.  (It goes after because the HTTP response is evaluated in the pipeline's reverse order).  Note that the ResponseHeaderMiddleware option values configured in the Startup class can be overridden by header values passed during a particular request.  Here is a complete example, repeating the above code for clarity:
 ```C#
     app.UseSftpUpload(options => {
         options.FileNameHeader = "X-SftpFileName";
